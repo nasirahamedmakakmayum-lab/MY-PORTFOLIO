@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+     <style> * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+ 
+nav {
+  background: #333;
+  color: #fff;
+  padding: 1em;
+  display: flex;
+  justify-content: space-around;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+ 
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  padding: 1em;
+}
+
+ 
+.header {
+  text-align: center;
+  padding: 2em;
+  background: url('images/background.jpg') no-repeat center center/cover;
+  color: white;
+}
+
+.welcome {
+  font-size: 1.8em;
+  font-weight: bold;
+  margin-top: 1em;
+}
+
+ 
+ul, ol {
+  padding-left: 1.5em;
+  margin: 1em 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 200px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: rotate(5deg) scale(1.05);
+}
+
+ 
+form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 2em;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #333;
+  color: white;
+  padding: 0.7em 2em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+ 
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+</style>
+</head>
+<body>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  
+</section>
+    <h2>Hobbies & Skills</h2>
+    <ul>
+      <li>🎨 Drawing</li>
+      <li>💻 Coding</li>
+      <li>📚 Reading</li>
+    </ul>
+
+    <h2>Weekly Schedule</h2>
+    <table>
+      <tr><th>Day</th><th>Activity</th></tr>
+      <tr><td>Monday</td><td>Work on projects</td></tr>
+      <tr><td>Tuesday</td><td>Study JavaScript</td></tr>
+      <tr><td>Wednesday</td><td>Attend meetup</td></tr>
+    </table>
+
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src=""
+       alt="Hobby 1">
+      <img src="images/img2.jpg" alt="Hobby 2">
+      <img src="images/img3.jpg" alt="Hobby 3">
+    </div>
+  </section>
+    </br>
+</br>
+  <section>
+      <div class="video-intro">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video" allowfullscreen></iframe>
+    </div>
+  </section>
+</body>
+</html>
